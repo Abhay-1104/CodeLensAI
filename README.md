@@ -1,6 +1,6 @@
 # 🔍 CodeLensAI
 
-**AI-poered code review platform** — paste your code, get instant structured feedback with a quality score, detected issues, performance tips, and best practices.
+**AI-powered code review platform** — paste your code, get instant structured feedback with a quality score, detected issues, performance tips, and best practices.
 
 🔗 **Live Demo:** 
 
